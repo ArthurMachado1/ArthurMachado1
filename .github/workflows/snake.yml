@@ -8,8 +8,7 @@ on:
     branches:
       - main
 
-permissions:
-  contents: write
+permissions: write-all
 
 jobs:
   build:
@@ -19,6 +18,12 @@ jobs:
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
+
+      - name: Verificar calendário visível pelo token
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api graphql -F login=ArthurMachado1 -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } } }'
 
       - name: Gerar snake.svg e snake-dark.svg
         uses: Platane/snk@v3

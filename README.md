@@ -23,17 +23,13 @@ Trabalho com **Python**, **PHP (Laravel)**, **Node.js/TypeScript**, **PostgreSQL
   <img alt="Node.js" title="Node.js" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
   <img alt="TypeScript" title="TypeScript" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
   <img alt="JavaScript" title="JavaScript" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img alt="Fastify" title="Fastify" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg" />
   <img alt="React / React Native" title="React / React Native" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
   <img alt="PostgreSQL" title="PostgreSQL" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
   <img alt="Supabase" title="Supabase" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" />
   <img alt="OpenCV" title="OpenCV" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" />
-  <img alt="NumPy" title="NumPy" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
   <img alt="Docker" title="Docker" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-  <img alt="Nginx" title="Nginx" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" />
   <img alt="AWS" title="Amazon Web Services" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
   <img alt="Google Cloud" title="Google Cloud Platform" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" />
-  <img alt="Cloudflare" title="Cloudflare" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" />
   <img alt="Git" title="Git" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="GitHub Actions" title="GitHub Actions" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />
   <img alt="Linux" title="Linux" height="32" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
@@ -48,7 +44,7 @@ Trabalho com **Python**, **PHP (Laravel)**, **Node.js/TypeScript**, **PostgreSQL
   <tr>
     <td>
       <img
-        src="https://github-readme-stats.vercel.app/api?username=ArthurMachado1&show_icons=true&include_all_commits=true&count_private=true&theme=radical"
+        src="https://github-readme-stats-fast.vercel.app/api?username=ArthurMachado1&show_icons=true&include_all_commits=true&count_private=true&theme=radical"
         alt="Estatísticas do GitHub"
         width="420"
         height="180"
@@ -56,7 +52,7 @@ Trabalho com **Python**, **PHP (Laravel)**, **Node.js/TypeScript**, **PostgreSQL
     </td>
     <td>
       <img
-        src="https://github-readme-streak-stats.herokuapp.com/?user=ArthurMachado1&theme=radical"
+        src="https://streak-stats.demolab.com/?user=ArthurMachado1&theme=radical"
         alt="Sequência de Commits"
         width="420"
         height="180"
@@ -67,7 +63,7 @@ Trabalho com **Python**, **PHP (Laravel)**, **Node.js/TypeScript**, **PostgreSQL
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurMachado1&layout=compact&theme=radical"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ArthurMachado1&layout=compact&theme=radical"
     alt="Linguagens Mais Usadas"
     height="160"
   />
